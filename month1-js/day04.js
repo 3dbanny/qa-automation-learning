@@ -174,3 +174,52 @@ for (let i = 1; i <= 9; i++) {
     }
     console.log(row);
 }
+
+
+//tasks: isEven(n), max3(a,b,c), factorial(n) with a loop, sumTo(n), isPrime(n). Write two of them as arrow functions
+
+function isEven(n) {
+    return (n % 2 === 0) ? true : false;
+}
+function max3(a, b, c) {
+    return (a > b && a > c) ? a : (b > c) ? b : c;
+}
+let factorial = (n) => {
+    let result = 1;
+    for (let i = 1; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+};
+let sumTo = (n) => {
+    let result = 0;
+    for (let i = 1; i <= n; i++) {
+        result += i;
+    }
+    return result;
+};
+let isPrime = (n) => {
+    if (n <= 1) return false;
+    for (let i = 2; i <= Math.sqrt(n); i++) {
+        if (n % i === 0) return false;
+    }
+    return true;
+};
+/* Short answer: divisors come in pairs. One number in each pair is always at most √n. If you find no divisor up to √n, none exists.git 
+Why start at 2:
+
+1 divides every number.
+n divides itself.
+Neither tells you if n is prime. Only divisors from 2 up count.
+
+Why stop at √n:
+
+If n has a divisor, it has a partner: a * b = n.
+Both numbers cannot be bigger than √n. Then a * b would be bigger than n.
+So at least one of the pair is ≤ √n. Finding that one is enough.
+
+Example, n = 36 (√36 = 6):
+
+Pairs: 2×18, 3×12, 4×9, 6×6.
+Every pair has a number ≤ 6. The loop finds 2 on the first step and returns false
+*/
