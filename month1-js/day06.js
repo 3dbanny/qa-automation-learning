@@ -245,3 +245,4 @@ function describeTestCase() {
 }
 testCase2.describeTestCase(); // testCase id: 18, title: Clicking the toggle, status: pass
 testCase3.describeTestCase();
+
