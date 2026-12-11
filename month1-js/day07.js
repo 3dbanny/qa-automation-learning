@@ -133,4 +133,4 @@ testCases.splice(0,0, {id:0, status: "Passed"});
 console.log(testCases);
 let copytestCases =  testCases.slice(0,5);
 console.log(copytestCases);
-console.log(testCases.findIndex(passedCases => testCases.status == "Passed"));
+console.log(testCases.findIndex(passedCases => passedCases.status == "Passed"));
