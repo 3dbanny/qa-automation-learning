@@ -11,3 +11,4 @@ console.log( `Hello, ${firstName}!`, typeof firstName );
 console.log( `You are ${age} years old.`, typeof age );
 console.log( `Your first number is ${firstNumber} and your second number is ${secondNumber}.`, typeof firstNumber, typeof secondNumber );
 console.log( `The last Name is ${lastName}.`, typeof lastName );
+
