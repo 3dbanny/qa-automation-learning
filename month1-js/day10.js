@@ -197,3 +197,34 @@ for (const [status, list] of grouped) {
     const titles = list.map(t => t.title).join(", ");
     console.log(`${status} (${list.length}): ${titles}`);
 }
+
+//codewars
+
+
+var capitals = function (word) {
+  let counter = [];
+	for (let i = 0; i < word.length; i++) {
+    if (word[i] === word[i].toUpperCase()) {
+      
+      counter.push(i) ;
+    }
+  }
+  return counter;
+  // Write your code here
+};
+
+console.log (capitals("CodEWaRs"));
+
+function filter_list(l) {
+    let numberedArrey = [];
+    for (let i = 0; i < l.length; i++) {
+        if (typeof l[i] == "number") {
+            numberedArrey.push(l[i])
+        }
+        
+
+    }
+    return numberedArrey;
+}
+  
+console.log(filter_list([1,2,"a","b"]));
