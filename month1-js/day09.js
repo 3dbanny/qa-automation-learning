@@ -104,8 +104,9 @@ console.log(checkSpam('free xxxxx'))
 console.log(checkSpam("innocent rabbit"))
 
 function truncateText(str, maxlength) {
+    let  truncatedString = "";
     if (str.length >= maxlength) {
-        truncatedString = str.slice(0,maxlength-1) + "..."
+      truncatedString = str.slice(0,maxlength-1) + "..."
     } else truncatedString = str;
     return truncatedString;
 }
@@ -177,7 +178,7 @@ const tests = [
 
 function summary1(arr){
     console.log("1. summary:")
- for (i=0; i<arr.length; i++){
+ for (let i=0; i<arr.length; i++){
     console.log(`Test ${arr[i].id}: ${arr[i].title} [${arr[i].status}]`)
  };
 };
@@ -187,7 +188,7 @@ function summary2(arr){
     console.log("2. summaryimproved:")
     console.log(`${'id'.padEnd(2)} ${'title'.padEnd(30)} ${'status'.padEnd(10)}`);
     console.log(`${''.padEnd(2, "-")} ${''.padEnd(30, "-")} ${''.padEnd(10, "-")}`);
-    for (i=0; i<arr.length; i++){
+    for (let i=0; i<arr.length; i++){
     console.log(`${String(arr[i].id).padEnd(2)}: ${String(arr[i].title).padEnd(30)} [${String(arr[i].status).padEnd(10)}]`)
  };
 };
