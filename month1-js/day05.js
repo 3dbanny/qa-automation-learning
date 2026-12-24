@@ -15,7 +15,7 @@ A few examples of breaking this rule:
     checkPermission – would be bad if it displays the access granted/denied message (should only perform the check and return the result).
 
 */
-function checkAge(age) {
+function checkAge0(age) {
   if (age > 18) {
     return true;
   } else {
@@ -23,11 +23,11 @@ function checkAge(age) {
   }
 }
 
-function checkAge(age) {
+function checkAge1(age) {
     return console.log ((age > 18) ? true : console.log('Did parents allow you?'));
 }
 
-function checkAge(age) {
+function checkAge2(age) {
     return console.log ((age > 18) || console.log('Did parents allow you?'));
 }
 
@@ -45,23 +45,23 @@ console.log(min(2, 5)); // 2
 console.log(pow(3, 3)); // 27
 
 /*Function expressions*/
-function sayHi() {
+function sayHi0() {
   console.log( "Hello" );
 }
 
-console.log( sayHi );
+console.log( sayHi0 );
 
 /*function is a value*/
-function sayHi() {   // (1) create
+function sayHi1() {   // (1) create
   console.log( "Hello" );
 }
 
-let func = sayHi;    // (2) copy -- lease note again: there are no parentheses after sayHi. 
+let func = sayHi1;    // (2) copy -- lease note again: there are no parentheses after sayHi. 
                      // If there were, then func = sayHi() would write the result of the call sayHi() into func, 
                      // not the function sayHi itself.
 
 func(); // Hello     // (3) run the copy (it works)!
-sayHi(); // Hello    //     this still works too (why wouldn't it)
+sayHi1(); // Hello    //     this still works too (why wouldn't it)
 
 
 
@@ -93,16 +93,7 @@ let theSum = (a, b) => {  // the curly brace opens a multiline function
 console.log( theSum(1, 2) ); // 3
 
 
-function ask(question, yes, no) {
-  if (confirm(question)) yes();
-  else no();
-}
 
-ask(
-  "Do you agree?",
-  () => console.log("You agreed."),
-  () => console.log("You canceled the execution.")
-);
 
 
 function solution(number) {

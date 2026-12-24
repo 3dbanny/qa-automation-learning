@@ -198,7 +198,7 @@ function summary3(arr){
     console.log("3. summaryFinal:")
     console.log(`${'id'.padEnd(2)} ${'title'.padEnd(30)} ${'status'.padEnd(10)}`);
     console.log(`${''.padEnd(2, "-")} ${''.padEnd(30, "-")} ${''.padEnd(10, "-")}`);
-    for (i=0; i<arr.length; i++){
+    for (let i=0; i<arr.length; i++){
     console.log(`${String(arr[i].id).padStart(2)}: ${String(arr[i].title).padEnd(30)} [${String(arr[i].status).padEnd(10)}]`);
  };
     console.log(`Total = ${arr.length} | Pass rate: ${(arr.filter(item => item.status === "pass" ).length / arr.length * 100).toFixed(1)} %`);

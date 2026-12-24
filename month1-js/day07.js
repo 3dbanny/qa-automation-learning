@@ -75,7 +75,7 @@ console.log(numberArr);
 
 //slice
 let arr2 = ["t","e","s","t"];
-copy0 = arr2.slice(1,3);
+let copy0 = arr2.slice(1,3);
 console.log(arr2);
 console.log(copy0);
 

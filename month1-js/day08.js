@@ -38,10 +38,10 @@ console.log(arr.reverse());
 //split and join
 let testStr = "test";
 console.log(testStr);
-splitStr = testStr.split('');
+let splitStr = testStr.split('');
 console.log(splitStr);
 
-joinStr = splitStr.join('');
+let joinStr = splitStr.join('');
 console.log(joinStr);
 
 //reduce/reduceRight

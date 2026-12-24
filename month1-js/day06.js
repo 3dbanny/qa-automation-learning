@@ -240,7 +240,7 @@ testCase3.steps.push("log out"); // add a new step to the copy, not the original
 console.log(testCase3);
 console.log(testCase2);
 
-function describeTestCase() {
+function describeTestCase1() {
     console.log("testCase id: " + this.id + ", title: " + this.title + ", status: " + this.status);
 }
 testCase2.describeTestCase(); // testCase id: 18, title: Clicking the toggle, status: pass
