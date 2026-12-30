@@ -115,7 +115,7 @@ console.log("F");
 
 //E.A.C.F.B.D
 
-////tasks from AI
+//tasks from AI
 function test1(){
     return new Promise((resolve, reject) => { setTimeout (()=>(resolve("Test 1 passed")),1000);
     });
@@ -181,3 +181,5 @@ async function runAll3(){
     }
     
 }
+
+Async_await; Microtasks
